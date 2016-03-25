@@ -1,2 +1,2 @@
--[x] Make a To Do page.
--[ ] Decide if we want to use the To Do page.
+- [x] Make a To Do page.
+- [ ] Decide if we want to use the To Do page.
